@@ -1,2 +1,2 @@
-# rock-paper-scissors
-Console Rock, Paper, Scissors game in Python (inputs must be capitalized).
+# 🚀 ROCK_PAPER_SCISSORS
+# 📝 Консольная игра «Камень, ножницы, бумага» на Python (ввод должен быть заглавными буквами).
